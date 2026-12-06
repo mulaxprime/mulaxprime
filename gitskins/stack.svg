@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 212" role="img" aria-label="Technology stack - Mulax Prime">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="860" height="212" fill="url(#bg)"/>
+
+  <ellipse cx="700" cy="80" rx="300" ry="100" fill="url(#glow)" opacity="0.1"/>
+
+  <g fill="#f1f5f9">
+    <text x="58" y="60" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="28" font-weight="800">Stack</text>
+    <text x="58" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="16" fill="#a0aec0">Everyday tools</text>
+
+    <text x="58" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="20" fill="#fff">Python</text>
+    <circle cx="118" y="136" r="2.5" fill="#94a3b8"/>
+    <text x="128" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="15" fill="#64748b">HTML</text>
+    <circle cx="182" y="136" r="2.5" fill="#94a3b8"/>
+    <text x="192" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="15" fill="#64748b">CSS</text>
+    <circle cx="238" y="136" r="2.5" fill="#94a3b8"/>
+    <text x="248" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="15" fill="#64748b">JavaScript</text>
+
+    <text x="58" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="20" fill="#fff">Frameworks</text>
+    <circle cx="118" y="176" r="2.5" fill="#94a3b8"/>
+    <text x="128" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="13" fill="#64748b">Node.js</text>
+    <circle cx="182" y="176" r="2.5" fill="#94a3b8"/>
+    <text x="192" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui, sans-serif" font-size="13" fill="#64748b">React</text>
+  </g>
+</svg>

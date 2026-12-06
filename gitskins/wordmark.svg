@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 100" role="img" aria-label="Mulax Prime">
+  <defs>
+    <linearGradient id="wordGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="620" height="100" fill="url(#wordGrad)"/>
+
+  <ellipse cx="310" cy="50" rx="50" ry="35" fill="url(#orb)" opacity="0.3"/>
+
+  <text x="50" y="70" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#f1f5f9" letter-spacing="-2">MULAX</text>
+  <text x="330" y="70" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#f1f5f9" letter-spacing="-2">PRIME</text>
+
+  <circle cx="580" cy="40" r="12" fill="#10b981" opacity="0.5"/>
+  <circle cx="592" cy="40" r="8" fill="#10b981" opacity="0.3"/>
+</svg>
